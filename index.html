@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jordan | Personal Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #050914;
+  color: white;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #080e1c;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #14294b;
+}
+
+.logo {
+  color: #168cff;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #168cff;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 8vw, 65px);
+  margin: 15px 0;
+}
+
+.hero h1 span {
+  color: #168cff;
+  text-shadow: 0 0 20px #087bff;
+}
+
+.hero p {
+  color: #aab8ce;
+  max-width: 600px;
+  margin-bottom: 25px;
+}
+
+.tag {
+  color: #168cff;
+  border: 1px solid #168cff;
+  padding: 7px 17px;
+  border-radius: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #087bff;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 7px;
+  text-decoration: none;
+  margin: 7px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #0053ad;
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #168cff;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.section-title span {
+  color: #168cff;
+}
+
+.about {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  color: #b8c5d8;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #0b1426;
+  border: 1px solid #172e50;
+  padding: 25px;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: #168cff;
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px #087bff33;
+}
+
+.card h3 {
+  color: #168cff;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aab8ce;
+  font-size: 14px;
+}
+
+.contact {
+  text-align: center;
+  background: #080e1c;
+}
+
+.contact p {
+  color: #aab8ce;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #8795aa;
+  border-top: 1px solid #172e50;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 12px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JORDAN.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+  <h1>Hi, I'm <span>Jordan</span></h1>
+
+  <p>
+    Web Developer & Digital Creator.
+    I create modern websites, explore technology
+    and turn creative ideas into digital experiences.
+  </p>
+
+  <div>
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About <span>Me</span></h2>
+  <div class="about">
+    <p>
+      I'm Jordan, a passionate digital creator interested
+      in web development, technology and innovation.
+      I enjoy learning new skills and building digital
+      projects that solve problems and make an impact.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Creating the structure of modern websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Designing beautiful and responsive interfaces.</p>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Adding interactive features to websites.</p>
+    </div>
+
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>Creating attractive digital experiences.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My <span>Projects</span></h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Jordan Creations</h3>
+      <p>A website creation business showcasing digital services.</p>
+      <a href="https://jordancreationzofficial.netlify.app/"
+         class="btn" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Personal Portfolio</h3>
+      <p>My personal website and digital identity.</p>
+      <a href="#home" class="btn">Explore</a>
+    </div>
+
+    <div class="card">
+      <h3>Future Projects</h3>
+      <p>More creative technology projects coming soon.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's <span>Connect</span></h2>
+  <p>Have a project or idea? I'd love to hear from you.</p>
+  <a href="mailto:YOUR_EMAIL_HERE" class="btn">Email Me</a>
+</section>
+
+<footer>
+  <p>© 2026 Jordan. All Rights Reserved.</p>
+  <p>Designed with passion and creativity.</p>
+</footer>
+
+</body>
+  </html>
+      
